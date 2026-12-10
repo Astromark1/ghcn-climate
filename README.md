@@ -45,6 +45,26 @@ python src/flag_quality.py
 
 Suspect periods are stored in `quality_flags.csv`; trends will be computed with and without them as a sensitivity check.
 
+## Results (TAVG, annual means)
+
+![Trend of annual TAVG anomalies](reports/figures/trend_anomalies.png)
+
+Linear trend of annual mean temperature, °C per decade, with 95% confidence interval, for different start years (raw data; only years with at least 300 valid days):
+
+| Start year | Pisa (control) | Trapani (main) |
+|---|---|---|
+| 1966 | 0.37 ± 0.06 | 0.19 ± 0.06 |
+| 1976 | 0.40 ± 0.09 | 0.24 ± 0.07 |
+| 1986 | 0.36 ± 0.12 | 0.22 ± 0.10 |
+| 1996 | 0.44 ± 0.19 | 0.30 ± 0.16 |
+
+- Both stations show a positive trend, whatever the start year.
+- Excluding the suspect period at Trapani (2008-2010) leaves the trend unchanged (0.19 °C per decade, from 1966).
+- The two stations agree on the sign but not on the size: Pisa is 0.14-0.18 °C per decade above Trapani for every start year. From 1966 the intervals do not overlap. The cause is not determined (local effects, how TAVG is computed, or a real regional difference).
+- Pisa's full-series trend (0.24 from 1945) is lower than the post-1966 one, because a few warm years at the start of the record flatten the line. Trends from short series depend on the start year.
+
+**Caveat:** the confidence intervals assume independent years; year-to-year correlation probably makes the real intervals wider.
+
 ## Limitations
 - Stations were selected on 2023 completeness, which favours stations still active (survivorship bias).
 - Suspect windows were chosen by inspecting TMAX-TAVG tables; station metadata was not checked, and the cause of the anomalies is unknown.
