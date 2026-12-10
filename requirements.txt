@@ -17,6 +17,7 @@ python-dateutil==3.0.0
 python-dotenv==1.2.4
 pytz==2026.6
 requests==2.34.2
+scipy==1.15.3
 six==1.17.0
 SQLAlchemy==2.0.58
 typing_extensions==4.16.0
