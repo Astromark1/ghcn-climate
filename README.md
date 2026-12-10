@@ -63,7 +63,9 @@ Linear trend of annual mean temperature, °C per decade, with 95% confidence int
 - The two stations agree on the sign but not on the size: Pisa is 0.14-0.18 °C per decade above Trapani for every start year. From 1966 the intervals do not overlap. The cause is not determined (local effects, how TAVG is computed, or a real regional difference).
 - Pisa's full-series trend (0.24 from 1945) is lower than the post-1966 one, because a few warm years at the start of the record flatten the line. Trends from short series depend on the start year.
 
-**Caveat:** the confidence intervals assume independent years; year-to-year correlation probably makes the real intervals wider.
+**Residual check:** lag-1 autocorrelation of the residuals is -0.06 (Pisa) and 0.03 (Trapani), indistinguishable from zero (standard error about 0.13), so the confidence intervals above were not widened. Only lag 1 was tested; the residuals of the two stations move together, which reflects shared regional variability.
+
+**Where the difference comes from:** the Pisa-Trapani difference is positive in every season (from 1966, suspect periods excluded: DJF 0.32 ± 0.10, MAM 0.11 ± 0.08, JJA 0.16 ± 0.09, SON 0.18 ± 0.08 °C per decade) and strongest in winter. From later start years the annual difference stays between 0.14 and 0.19 but its interval widens, and from 1996 (26 years) it can no longer be told apart from zero or from 0.19. Several seasons and start years were tested, so the winter peak is an observation to verify, not an explanation; seasonal residuals were not checked for autocorrelation. The cause remains undetermined.
 
 ## Limitations
 - Stations were selected on 2023 completeness, which favours stations still active (survivorship bias).
