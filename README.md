@@ -73,3 +73,10 @@ Linear trend of annual mean temperature, °C per decade, with 95% confidence int
 - TAVG may be computed differently over time: at Cagliari, TAVG minus (TMAX+TMIN)/2 drifts from +0.27 to -0.18 °C. Cagliari is therefore not part of the main analysis.
 - One station per city: local effects (instrument, siting, urbanisation) cannot be separated from climate signal.
 - Absolute temperatures differ a lot between stations, so trends will use anomalies relative to each station's own baseline.
+
+## Validation against the NCEI API
+
+`src/api_client.py` queries the NCEI Access Data Service (`daily-summaries`, JSON, metric units) with retries and error handling, and compares it with the PostgreSQL database day by day.
+
+- Window 2023-01-01 to 2025-08-24: 956 days per station, with 0 differing values and 0 days present in only one source, for TAVG, TMAX and PRCP at both stations. This validates parsing, unit conversion and loading; both sources come from GHCN-Daily, so it does not validate the measurements themselves.
+- The API has no data after 2025-08-24 for Trapani or Pisa (checked on 2026-12-16), so there was nothing to append. 2025 stays out of the annual means (236 days, below the 300-day threshold).
